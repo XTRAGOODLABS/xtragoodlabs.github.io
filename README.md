@@ -2,7 +2,7 @@
 
 The website at **https://xtragoodlabs.github.io** — free Mac apps for DJs and beatmakers, with small browser demos of each:
 
-- [Spin Deck™](https://github.com/XTRAGOODLABS/spin-deck)
+- Spin Deck™ — private beta (email xtragoodlabs@gmail.com for access)
 - [GOOD MIXX™](https://github.com/XTRAGOODLABS/good-mixx)
 - [Crate OS™](https://github.com/XTRAGOODLABS/crate-os)
 - [Beatdeck™ Studio](https://github.com/XTRAGOODLABS/beatdeck-studio)
